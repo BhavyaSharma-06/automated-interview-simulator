@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Automated Interview Simulator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🎙️ Automated Interview Simulator</h1>
+    <form id="user-form">
+      <input type="text" id="name" placeholder="Enter your name" required />
+      <input type="text" id="role" placeholder="Enter job role (e.g. Web Developer)" required />
+      <button type="submit">Start Interview</button>
+    </form>
+
+    <div id="chat-box" class="hidden">
+      <div id="chat"></div>
+      <form id="message-form">
+        <input type="text" id="message" placeholder="Type your answer..." required />
+        <button type="submit">Send</button>
+      </form>
+      <div id="download-container" class="hidden">
+        <button class="download-button" onclick="window.open('/download', '_blank')">📥 Download Summary</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
